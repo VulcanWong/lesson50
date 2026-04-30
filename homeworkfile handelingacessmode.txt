@@ -1,0 +1,16 @@
+['1'],[sammy],[9],male
+['2'],[jammi],[10],female
+['3'],[contance],[11],female
+['4'],[johanna],[9],female
+['5'],[camila],[10],female
+['6'],[colette],[9],female
+['7'],[mateo],[11],male
+['8'],[seek],[10],male
+['9'],[figure],[10],male
+['10'],[sukura],[11],female
+['11'],[doey],[9],male
+['12'],[prototype],[11],male
+['13'],[lily],[10],female
+['14'],[poppy],[11],female
+['15'],[billie],[11],male
+['16'],[micheal],[10],male
